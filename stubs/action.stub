@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Application\Actions;
+
+use {{ namespace }}\Application\Data\{{ data }};
+
+final readonly class {{ class }}
+{
+    public function handle({{ data }} $data): void
+    {
+        // Coordinate the use case here.
+    }
+}

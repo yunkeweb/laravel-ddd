@@ -1,0 +1,15 @@
+laravel: .
+
+providers:
+  - Yunkeweb\LaravelDdd\LaravelDddServiceProvider
+
+workbench:
+  install: false
+  discovers:
+    config: false
+    factories: false
+    web: false
+    api: false
+    commands: false
+    components: false
+    views: false

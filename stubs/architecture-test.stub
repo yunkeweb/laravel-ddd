@@ -1,0 +1,24 @@
+<?php
+
+declare(strict_types=1);
+
+arch('domain uses strict types')
+    ->expect('{{ rootNamespace }}\*\Domain')
+    ->toUseStrictTypes();
+
+arch('domain has no framework dependency')
+    ->expect('{{ rootNamespace }}\*\Domain')
+    ->not->toUse([
+        'App',
+        'Illuminate',
+        '{{ rootNamespace }}\*\Application',
+        '{{ rootNamespace }}\*\Infrastructure',
+        '{{ rootNamespace }}\*\Presentation',
+    ]);
+
+arch('application does not depend on presentation')
+    ->expect('{{ rootNamespace }}\*\Application')
+    ->not->toUse([
+        'Illuminate\Http',
+        '{{ rootNamespace }}\*\Presentation',
+    ]);

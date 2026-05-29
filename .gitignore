@@ -13,6 +13,8 @@ yarn-error.log
 .phpunit.cache
 .phpunit.result.cache
 /build
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
 
 # IDE Helper
 _ide_helper.php
@@ -30,3 +32,6 @@ phpstan.neon
 testbench.yaml
 /docs
 /coverage
+
+# Agent
+/.agents

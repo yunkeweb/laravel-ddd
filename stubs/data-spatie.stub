@@ -1,0 +1,14 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Application\Data;
+
+use Spatie\LaravelData\Data;
+
+final class {{ class }} extends Data
+{
+    public function __construct(
+        // Add input properties for this use case.
+    ) {}
+}

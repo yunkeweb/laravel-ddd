@@ -1,0 +1,16 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Presentation\Http\Controllers;
+
+use Illuminate\Http\JsonResponse;
+use {{ namespace }}\Presentation\Http\Requests\{{ request }};
+
+final readonly class {{ class }}
+{
+    public function __invoke({{ request }} $request): JsonResponse
+    {
+        return response()->json(status: 204);
+    }
+}

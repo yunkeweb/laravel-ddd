@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Infrastructure\Persistence\Eloquent\Repositories;
+
+use {{ namespace }}\Domain\Contracts\{{ contract }};
+
+final class {{ class }} implements {{ contract }}
+{
+    //
+}
